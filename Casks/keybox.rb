@@ -6,7 +6,7 @@ cask "keybox" do
       verified: "github.com/isdou/keybox/"
   name "Keybox"
   desc "Menu bar vault for LLM API keys, live balances, and SSH servers"
-  homepage "https://isdou.github.io/keybox/"
+  homepage "https://keybox.isdou.app/"
 
   livecheck do
     url :url
