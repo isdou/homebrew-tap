@@ -1,6 +1,6 @@
 cask "keybox" do
-  version "1.4.0"
-  sha256 "8031d2afd095b8b62a4a4cc2baf9b352c8f4668176eca0cc5933cd62873f524d"
+  version "1.4.1"
+  sha256 "bef5a4929161fe83093d42fc80dd4805b27dbf4888fc82fb709d983c14bb4853"
 
   url "https://github.com/isdou/keybox/releases/download/v#{version}/Keybox-v#{version}-macos-universal.dmg",
       verified: "github.com/isdou/keybox/"
