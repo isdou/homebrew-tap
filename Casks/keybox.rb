@@ -5,7 +5,7 @@ cask "keybox" do
   url "https://github.com/isdou/keybox/releases/download/v#{version}/Keybox-v#{version}-macos-universal.dmg",
       verified: "github.com/isdou/keybox/"
   name "Keybox"
-  desc "Menu bar vault for LLM API keys, live balances, and SSH servers"
+  desc "Menu bar vault for LLM API keys, live balances, SSH servers, and 2FA recovery codes"
   homepage "https://keybox.isdou.app/"
 
   livecheck do
