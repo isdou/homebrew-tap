@@ -1,8 +1,8 @@
 class AntigravityIsdouTheme < Formula
   desc "Minimalist UI overhaul, Chinese localization & workflow suite for Google Antigravity"
   homepage "https://isdou.github.io/antigravity-isdou-theme/"
-  url "https://github.com/isdou/antigravity-isdou-theme/releases/download/v1.0.1/antigravity-isdou-theme-v1.0.1.zip"
-  sha256 "e30715bfc65573ad3fda106439c4b27ecc48fa2cf808f38aac847af94a8a6a24"
+  url "https://github.com/isdou/antigravity-isdou-theme/releases/download/v1.0.2/antigravity-isdou-theme-v1.0.2.zip"
+  sha256 "2151e133e643b5bd71be60200ccd2c17f17017b812f6b1c5b7287ae4d2cc3ca7"
   license "MIT"
 
   depends_on "node@22"
